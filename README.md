@@ -10,8 +10,11 @@ A proposta é usar ferramentas de análise de dados para organizar informações
 
 > ⚠️ A Imobiliária Marque é uma empresa fictícia. Todos os dados foram criados para fins de estudo e portfólio.
 
-<!-- Dica: grave um GIF navegando pelo painel e coloque aqui -->
-<!-- ![Demonstração](docs/demo.gif) -->
+
+
+https://github.com/user-attachments/assets/fce802d4-844d-4d68-838b-ea7d7b4a481f
+
+
 
 ## Perguntas de negócio
 
