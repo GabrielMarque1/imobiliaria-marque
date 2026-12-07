@@ -12,7 +12,7 @@ A proposta é usar ferramentas de análise de dados para organizar informações
 
 
 
-https://github.com/user-attachments/assets/fce802d4-844d-4d68-838b-ea7d7b4a481f
+https://github.com/user-attachments/assets/41a2b5a9-a3d7-4ecb-9ebe-0ae1a913d681
 
 
 
